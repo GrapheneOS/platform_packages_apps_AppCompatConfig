@@ -7,7 +7,7 @@ plugins {
 }
 
 dependencies {
-    implementation("com.google.protobuf:protobuf-kotlin:4.36.0")
+    implementation("com.google.protobuf:protobuf-kotlin:4.37.1")
     protobuf(files("proto"))
     implementation(kotlin("stdlib-jdk8"))
 }
